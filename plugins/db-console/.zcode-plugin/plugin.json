@@ -1,0 +1,40 @@
+{
+  "name": "db-console",
+  "version": "0.1.0",
+  "description": "在对话侧栏连接 SQLite、PostgreSQL、MySQL：看板、关系图、图表、数据网格和 SQL 控制台；Agent 发起的写操作要你在面板里确认后才执行。",
+  "author": {
+    "name": "Godw"
+  },
+  "skills": "skills",
+  "mcpServers": {
+    "db-console": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["${ZCODE_PLUGIN_ROOT}/dist/server.mjs"],
+      "cwd": "${ZCODE_PROJECT_DIR}",
+      "env": {
+        "ZCODE_WORKSPACE_ROOT": "${ZCODE_PROJECT_DIR}",
+        "DB_CONSOLE_DATA_DIR": "${ZCODE_PLUGIN_DATA}"
+      }
+    }
+  },
+  "ui": {
+    "surfaces": [
+      {
+        "id": "db-console",
+        "title": {
+          "zh-CN": "数据库看板",
+          "en-US": "Database Console"
+        },
+        "icon": "database",
+        "server": "db-console",
+        "resourceUri": "ui://db-console/panel.html",
+        "availability": "session"
+      }
+    ]
+  },
+  "description_i18n": {
+    "zh-CN": "在对话侧栏连接 SQLite、PostgreSQL、MySQL：看板、关系图、图表、数据网格和 SQL 控制台；Agent 发起的写操作要你在面板里确认后才执行。",
+    "en": "Work with SQLite, PostgreSQL and MySQL in a side panel: dashboard, relationship diagram, charts, data grid and SQL console. Writes initiated by the agent run only after the user confirms them in the panel."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "dev-prototype-8c304880",
+  "plugins": [
+    {
+      "name": "db-console",
+      "source": "./db-console",
+      "version": "0.1.0",
+      "icon": "https://api.iconify.design/mdi/database.svg?color=%232563eb",
+      "description": "在对话侧栏连接 SQLite、PostgreSQL、MySQL：看板、关系图、图表、数据网格和 SQL 控制台；Agent 发起的写操作要你在面板里确认后才执行。",
+      "displayName": "Database Console",
+      "displayName_i18n": {
+        "zh-CN": "数据库看板"
+      },
+      "description_i18n": {
+        "zh-CN": "在侧栏连接 SQLite、PostgreSQL、MySQL：看板、关系图、图表、数据网格与 SQL 控制台，Agent 的写操作需在面板确认。"
+      }
+    }
+  ]
+}
